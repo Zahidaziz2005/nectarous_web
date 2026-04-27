@@ -1,0 +1,347 @@
+.top-bar {
+    background-color: #800020; /* Deep Maroon */
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 14px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #FDF9F0; /* Cream background */
+}
+
+.nav-links li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+
+.hero-img {
+    height: 85vh; /* Covers most of the screen */
+    object-fit: cover; /* Crops the image to fit without stretching */
+    object-position: center;
+}
+
+/* Customizing the dots/indicators to match your maroon theme */
+.carousel-indicators [data-bs-target] {
+    background-color: #800020; 
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.footer-section {
+    background-color: var(--nectarous-maroon);
+    color: white;
+    padding: 60px 0 20px 0;
+    margin-top: 50px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.footer-col h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.footer-col p, .footer-links li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.footer-logo {
+    max-width: 150px;
+    margin-bottom: 30px;
+    filter: brightness(0) invert(1); /* Makes logo white if it's dark */
+}
+
+/* Newsletter Input */
+.newsletter-box {
+    position: relative;
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 5px 15px;
+    display: flex;
+}
+
+.newsletter-box input {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 10px;
+    width: 100%;
+}
+
+.newsletter-box input::placeholder { color: rgba(255,255,255,0.7); }
+
+.newsletter-box button {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 50px;
+    padding-top: 20px;
+}
+
+.social-icons {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-end; /* Matches the bottom right alignment */
+    gap: 20px;
+    padding-right: 10%;
+}
+
+
+/* Section Title Styling */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    color: #4a1a2c;
+    font-size: 2.5rem;
+}
+
+/* Product Card Styling */
+.product-card {
+    position: relative;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Rounded colored background for images */
+.product-img-wrapper {
+    background-color: #f8f5f0; /* Soft cream color */
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 280px;
+    overflow: hidden;
+}
+
+.product-img-wrapper img {
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Professional Sale Badge */
+.badge-sale {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #800020;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    z-index: 2;
+}
+
+.product-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9rem;
+    margin-right: 8px;
+}
+
+.price-current {
+    color: #800020;
+    font-weight: bold;
+}
+
+/* View All Button */
+.btn-view-all {
+    display: inline-block;
+    background-color: #800020;
+    color: white;
+    padding: 12px 45px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: opacity 0.3s;
+}
+
+.btn-view-all:hover {
+    color: white;
+    opacity: 0.9;
+}
+
+/* Recipe Layout Adjustments */
+.recipe-highlights .h-100 {
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-img-wrapper img {
+    border: 1px solid #ddd; /* Matches the soft border in your image */
+    transition: transform 0.3s ease;
+}
+
+.recipe-img-wrapper img:hover {
+    transform: scale(1.02);
+}
+
+/* Ensure images cover the entire div area like Shopify layouts */
+.object-fit-cover {
+    object-fit: cover;
+}
+
+.rounded-4 {
+    border-radius: 15px !important;
+}
+
+.product-card-simple {
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Product Title Styling */
+.product-title {
+    color: #4a1a2c;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Variant Buttons */
+.btn-variant {
+    border: 1px solid #4a1a2c;
+    border-radius: 20px;
+    padding: 8px 25px;
+    font-size: 0.9rem;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.btn-variant.active {
+    background-color: #4a1a2c;
+    color: white;
+}
+
+/* Quantity Controls */
+.quantity-wrapper {
+    width: 140px;
+}
+
+.qty-input {
+    width: 50px;
+}
+
+.btn-qty {
+    border: none;
+    background: transparent;
+    font-size: 1.2rem;
+    padding: 0 15px;
+}
+
+/* Buy It Now Button */
+.btn-buy-now {
+    background-color: #800020;
+    color: white;
+    transition: opacity 0.3s;
+}
+
+.btn-buy-now:hover {
+    color: white;
+    opacity: 0.9;
+}
+
+/* Image Container Border */
+.product-main-img-container {
+    border-width: 2px !important;
+}
+
+/* FAQ Title size adjustment */
+.faq-title {
+    font-size: 2.5rem; /* display-4 سے تھوڑا چھوٹا */
+}
+
+/* Question font size and style */
+.custom-faq-btn {
+    font-size: 1.1rem !important; /* پہلے سے تھوڑا چھوٹا */
+    color: #4a1a2c !important;
+    padding-left: 0 !important;
+}
+
+/* Body text styling */
+.custom-faq-body {
+    padding-left: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 25px !important;
+    color: #6c757d; /* ہلکا سرمئی رنگ جیسا کہ تصویر میں ہے */
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+Remove default blue shadow on click
+.accordion-button:focus {
+    box-shadow: none !important;
+}
+
+/* Custom Accordion Arrow (Optional: If you want to match the thin arrow in picture) */
+.accordion-button::after {
+    background-size: 1rem;
+    transition: transform 0.2s ease-in-out;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: transparent !important;
+    color: #4a1a2c !important;
+}
+
+.btn-maroon {
+    background-color: #800020 !important;
+    border: none;
+}
+.btn-teal {
+    background-color: #1b8a7b !important;
+    border: none;
+}
